@@ -1,0 +1,21 @@
+# Root requirements for Streamlit Community Cloud
+# Main app: "5-Search Engine/app.py"
+# Pinned to 2024-era LangChain 0.2.x so langchain.agents.initialize_agent,
+# langchain.callbacks.StreamlitCallbackHandler and langchain_community.tools
+# imports keep working. duckduckgo-search kept at 6.2.x (pre-rename to ddgs,
+# backend="api" still supported, matches langchain-community 0.2.x wrapper).
+
+streamlit==1.38.0
+
+langchain==0.2.16
+langchain-core==0.2.43
+langchain-community==0.2.16
+langchain-groq==0.1.10
+groq==0.11.0
+
+# Tool backends used by the agent
+duckduckgo-search==6.2.13
+arxiv==2.1.3
+wikipedia==1.4.0
+
+python-dotenv==1.0.1
